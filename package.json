@@ -1,0 +1,1 @@
+{"name":"scoth-academy-cloud","version":"0.2.0","private":true,"type":"module","scripts":{"start":"node server.js","check":"node --check server.js"},"engines":{"node":">=22"},"dependencies":{"express":"^4.21.2","pg":"^8.13.3","helmet":"^8.0.0"}}
